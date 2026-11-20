@@ -55,12 +55,6 @@ At Duke, with [Prof. Bhuwan Dhingra](https://users.cs.duke.edu/~bdhingra/), my r
 - **[architectural-damping](https://github.com/zanwenfu/architectural-damping)** · in progress. Can poisoned news change what an AI financial agent tells its user? Instruction-style text in 3 of 4 news articles changed the rating in 19 of 100 runs, against 2 of 100 clean; with 1 of 4 poisoned, no more often than clean. [Early results](https://zanwenfu.com/projects/architectural-damping).
 - **[football-llm-scaling](https://github.com/zanwenfu/football-llm-scaling)** · in progress. A fine-tuned Llama beats prompting at predicting World Cup results. Controls show the lead is memory of real 2022 scores: fake scores, unseen 2026 matches and hidden team names each remove it. [Early results](https://zanwenfu.com/projects/football-llm-scaling).
 
-### Writing
-
-- **[VYNN AI Against Claude: Two Races on NVIDIA](https://zanwenfu.com/blog/vynn_vs_claude)**: the same words to both, a model in 38 seconds against 7 min 24 s, and what was inside each.
-- **[An Operating System for AI Agents, with Git as Its Memory](https://zanwenfu.com/blog/agent_harness_blog)**: git as an agent's memory, and why everyone stops at the OS metaphor.
-- **[Taking AutoCodeRover from SWE-bench to the IDE](https://zanwenfu.com/blog/acr_blog)**: putting a research agent inside the IDE without breaking the developer's flow.
-
 ---
 
 <p align="center">
