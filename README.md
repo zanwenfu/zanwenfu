@@ -59,6 +59,5 @@ At Duke, with [Prof. Bhuwan Dhingra](https://users.cs.duke.edu/~bdhingra/), my r
 
 <p align="center">
   <sub>Teaching: TA for Prof. Robert Duvall at Duke, in <a href="https://zanwenfu.com/teaching/all">three software engineering courses</a>.<br/>
-  Off the keyboard: <a href="https://zanwenfu.com/music">fifteen years of clarinet</a>.<br/>
   Making something people want? I'd like to hear about it: <a href="mailto:zanwen.fu@duke.edu">zanwen.fu@duke.edu</a></sub>
 </p>
