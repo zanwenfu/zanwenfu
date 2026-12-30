@@ -32,11 +32,6 @@ Every team building agents rebuilds the same plumbing: memory, rollback, checks,
 
 ### Shipped
 
-**Robinhood**: Agentic AI team<br/>
-<sub>Machine Learning Engineer Intern · 2026 · [Robinhood Cortex](https://robinhood.com/us/en/newsroom/robinhood-presents-yes-no-event/)</sub>
-
-I solo-designed and shipped a proactive agent for Robinhood Cortex that decides when market news deserves a customer's attention, instead of waiting to be asked. It cut false positives five-fold in backtesting with no material event missed and scaled coverage 30× at flat latency. I also caught and fixed a production delivery failure that monitoring had missed.
-
 **[VYNN AI](https://vynnai.com)**: a personal financial analyst for every investor<br/>
 <sub>Founder and sole engineer · 2025 · [how it's built](https://zanwenfu.com/projects/vynn-ai) · [against Claude](https://zanwenfu.com/blog/vynn_vs_claude) · [agent code](https://github.com/Agentic-Analyst/stock-analyst)</sub>
 
