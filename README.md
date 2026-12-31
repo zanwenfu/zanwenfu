@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png">
   <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="./assets/banner-dark.avif">
   <source type="image/avif" srcset="./assets/banner.avif">
-  <img src="./assets/banner.png" alt="Zanwen Fu, founder and engineer. Make something people want. VYNN AI, Robinhood, AutoCodeRover (acquired by Sonar), Binance." width="100%">
+  <img src="./assets/banner.png" alt="Zanwen Fu, engineer, founder and researcher. Make something people want. Member of Technical Staff at Mercor; Robinhood and Binance; AutoCodeRover, acquired by Sonar; founder of VYNN AI." width="100%">
 </picture>
 </a>
 
@@ -14,45 +14,41 @@
   <a href="mailto:zanwen.fu@duke.edu">zanwen.fu@duke.edu</a>
 </p>
 
-Agents are easy to demo and hard to depend on. I build the ones people depend on.
+I try to make [things people want](https://makesomethingpeoplewant.dev), and I keep working until they're great. Technology should benefit people, so I find a real need, build the best solution I can, ship it and iterate. Good, better, best. [Never let it rest](https://neverstopbuilding.dev).
 
-I founded VYNN AI and built every part of it myself. Before that I was an early employee at AutoCodeRover, one of the first coding agents, which Sonar acquired. I've shipped agentic AI at Robinhood and reliability infrastructure for Binance's Web3 Wallet. What I took from all of it: the model is rarely what decides whether an agent holds up. Everything around it is. That's what I build now.
+I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that, I shipped agentic AI at Robinhood and reliability infrastructure for Binance's Web3 Wallet, was an early employee at AutoCodeRover (acquired by Sonar), and founded VYNN AI.
 
-### Now
+### Projects
 
-**[Tellwhen](https://tellwhen.app)**: AI alerts for anything on the web<br/>
-<sub>Creator · 2026 · live · [how it works](https://zanwenfu.com/projects/tellwhen)</sub>
+**[Tenth Symphony](https://tenthsymphony.com)**: tell your agent a story and hear an orchestra play it<br/>
+<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tenth-symphony) · [plugin](https://github.com/zanwenfu/tenth-symphony)</sub>
 
-Tell it what to watch in plain words, and it'll email you the moment it happens. It's built and live; now I'm running its evaluations.
+Most people who love music never get to write their own. Now the agent you already use can turn your story into a full score, and you hear it in the sound of real instruments.
 
-**[Agent OS](https://github.com/zanwenfu/taste-is-all-you-need)**: an operating system for AI agents<br/>
-<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/agent-os) · [the thesis](https://zanwenfu.com/blog/agent_harness_blog)</sub>
+**[Tellwhen](https://tellwhen.app)**: the fastest and most reliable AI alert for anything on the web<br/>
+<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tellwhen) · [live race](https://tellwhen.app/leaderboard)</sub>
 
-Every team building agents rebuilds the same plumbing: memory, rollback, checks, budgets. Agent OS is the layer underneath them. A central brain plans the work, each piece runs in its own process, and a monitor that can't touch anything signs off. Every step is a commit in git, so nothing unverified ships and nothing is ever lost.
-
-### Shipped
+The news you care about often reaches you too late. Say what to watch for in plain words, and Tellwhen messages you when it happens. In a public race against seven other alerts, it was first on 45 of 58 stories.
 
 **[VYNN AI](https://vynnai.com)**: a personal financial analyst for every investor<br/>
-<sub>Founder and sole engineer · 2025 · [how it's built](https://zanwenfu.com/projects/vynn-ai) · [against Claude](https://zanwenfu.com/blog/vynn_vs_claude) · [agent code](https://github.com/Agentic-Analyst/stock-analyst)</sub>
+<sub>Founder and sole engineer · 2025 · [how it's built](https://zanwenfu.com/projects/vynn-ai) · [agent code](https://github.com/Agentic-Analyst/stock-analyst)</sub>
 
-Ask about any company, fund, coin or prediction market and get a sourced report and a live Excel model in about two minutes, for about three cents. More than 5,000 investors have signed up, and the first 500 came without a dollar of marketing. The model never writes a number. Code computes every figure, and when VYNN disagrees with Wall Street, it stands by its number and shows you both.
+Everyday investors deserve the research that institutions pay thousands for. Ask about any company and get a sourced report and a live Excel model in about two minutes, with every number computed, not generated. More than 5,000 investors have signed up.
 
-**[AutoCodeRover](https://github.com/AutoCodeRoverSG/auto-code-rover)**: one of the first coding agents, [acquired by Sonar](https://www.sonarsource.com/company/press-releases/sonar-acquires-autocoderover-to-supercharge-developers-with-ai-agents/)<br/>
-<sub>Early employee · 2024 to 2025 · advised by [Prof. Abhik Roychoudhury](https://abhikrc.com/) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin) · [the story](https://zanwenfu.com/blog/acr_blog)</sub>
+**[AutoCodeRover](https://autocoderover.dev)**: one of the first coding agents, acquired by Sonar<br/>
+<sub>Early employee · 2024 to 2025 · [the story](https://zanwenfu.com/blog/acr_blog) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin)</sub>
 
-In 2024, before Claude Code or Codex, it fixed real GitHub issues on its own. I worked on lifting it to 51.6% on SWE-bench Verified and built Self-Fix, which, when no patch will apply, finds the agent at fault and reruns from there. I also built the JetBrains plugin end to end, which merges the agent's fix into the developer's latest code. After Sonar acquired it in 2025, the former AutoCodeRover team's Foundation Agent reached [#1 on SWE-bench's unfiltered leaderboard](https://www.sonarsource.com/company/press-releases/sonar-claims-top-spot-on-swe-bench-leaderboard/).
+In 2024, before Claude Code or Codex, it was fixing real GitHub issues on its own. I worked on lifting it to 51.6% on SWE-bench Verified, and built the JetBrains plugin that brought it into developers' editors.
 
-### Research
+### Papers
 
-At Duke, with [Prof. Bhuwan Dhingra](https://users.cs.duke.edu/~bdhingra/), my research tests coding agents, and the AI that judges their work, against real developers. Errata-Bench and Simulator Review, a study of AI reviewers, are coming soon.
+My own research on AI agents and language models, each paper sole-authored and accepted at an AAAI-27 or ICSE 2027 workshop.
 
-- **[LUMINA](https://github.com/zanwenfu/agentic-reviewers-for-SRMA)** · first author. Four agents that screen studies for medical systematic reviews: 98.2% sensitivity across 15 published reviews, with 35× fewer missed studies than a published baseline, at under a cent per citation.
-- **[architectural-damping](https://github.com/zanwenfu/architectural-damping)** · in progress. Can poisoned news change what an AI financial agent tells its user? Instruction-style text in 3 of 4 news articles changed the rating in 19 of 100 runs, against 2 of 100 clean; with 1 of 4 poisoned, no more often than clean. [Early results](https://zanwenfu.com/projects/architectural-damping).
-- **[football-llm-scaling](https://github.com/zanwenfu/football-llm-scaling)** · in progress. A fine-tuned Llama beats prompting at predicting World Cup results. Controls show the lead is memory of real 2022 scores: fake scores, unseen 2026 matches and hidden team names each remove it. [Early results](https://zanwenfu.com/projects/football-llm-scaling).
-
----
-
-<p align="center">
-  <sub>Teaching: TA for Prof. Robert Duvall at Duke, in <a href="https://zanwenfu.com/teaching/all">three software engineering courses</a>.<br/>
-  Making something people want? I'd like to hear about it: <a href="mailto:zanwen.fu@duke.edu">zanwen.fu@duke.edu</a></sub>
-</p>
+| Paper | Workshop | Code |
+| :-- | :-- | :-- |
+| Why Coding Agents' Final Reports Overclaim | Agentic SE, AAAI&#8209;27 | [GitHub](https://github.com/zanwenfu/agent-overclaims) |
+| A Git-Based Memory Layer for the Rules Users Give Coding Agents | Trust4RSI-Agent, AAAI&#8209;27 | [GitHub](https://github.com/zanwenfu/taste-is-all-you-need/tree/agent-os-paper) |
+| [BattleCityBench: When Multi-Agent Scores Mislead](https://battlecitybench.com) | WMAC, AAAI&#8209;27 | [GitHub](https://github.com/zanwenfu/battlecitybench) |
+| [Fake News and Planted Instructions in a Deployed LLM Stock-Rating Assistant](https://zanwenfu.com/projects/fake-news) | LLM Agents Under Threat in Cyberspace, AAAI&#8209;27 | Coming&nbsp;soon |
+| [Look-Ahead Bias from Pretraining Memory in Fine-Tuned LLM Forecasters: A Football Case Study](https://zanwenfu.com/projects/look-ahead-bias) | FinFM, AAAI&#8209;27 | [GitHub](https://github.com/zanwenfu/pretraining-memory-backtests) |
+| [Why Speculative Decoding Can Slow Generation in Eager PyTorch on a T4](https://zanwenfu.com/projects/speculative-decoding) | AIPerf, ICSE&nbsp;2027 | [GitHub](https://github.com/zanwenfu/speculative-decoding-t4) |
