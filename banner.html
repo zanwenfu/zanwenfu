@@ -16,12 +16,11 @@
   .frame::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--wall); }
   .label { position: absolute; top: 40px; left: 64px; font-family: "Geist Mono", monospace; font-size: 15px; letter-spacing: 1.4px; color: var(--fg4); }
   .name { position: absolute; left: 58px; top: 74px; font-size: 92px; font-weight: 400; letter-spacing: -4.6px; line-height: 1; }
-  .schools { position: absolute; left: 64px; top: 178px; font-size: 19px; letter-spacing: -0.2px; color: var(--fg3); }
-  .motto { position: absolute; left: 64px; top: 216px; font-size: 40px; letter-spacing: -1.4px; line-height: 1; }
+  .motto { position: absolute; left: 64px; top: 200px; font-size: 40px; letter-spacing: -1.4px; line-height: 1; }
   .motto .light { font-weight: 300; }
   .motto .hl { position: relative; display: inline-block; isolation: isolate; color: var(--hl-text); }
   .motto .hl::before { content: ""; position: absolute; z-index: -1; inset: 56% -.025em .015em -.025em; background: var(--hl); clip-path: polygon(0 8%, 100% 0, 99.6% 90%, .2% 100%); }
-  .creds { position: absolute; left: 64px; width: 744px; top: 292px; border-top: 1px solid var(--rule); padding-top: 20px; display: flex; justify-content: space-between; }
+  .creds { position: absolute; left: 64px; width: 776px; top: 292px; border-top: 1px solid var(--rule); padding-top: 20px; display: flex; justify-content: space-between; }
   .cred { display: flex; flex-direction: column; gap: 7px; }
   .cred b { font-weight: 400; font-size: 21px; letter-spacing: -0.3px; }
   .cred span { font-size: 15px; color: var(--fg3); }
@@ -33,15 +32,14 @@
 <body>
   <div class="banner" id="banner">
     <canvas id="mosaic" width="2560" height="800"></canvas>
-    <span class="label">FOUNDER &amp; ENGINEER</span>
+    <span class="label">ENGINEER, FOUNDER &amp; RESEARCHER</span>
     <div class="name">Zanwen Fu</div>
-    <div class="schools">Duke M.S. CS ’27 · NUS B.Comp. CS ’25</div>
     <div class="motto"><span class="light">Make something </span><span class="hl">people want</span></div>
     <div class="creds">
-      <div class="cred"><b>VYNN AI</b><span>Founder · 5K+ users</span></div>
-      <div class="cred"><b>Robinhood</b><span>Agentic AI</span></div>
+      <div class="cred"><b>Mercor</b><span>Member of Technical Staff</span></div>
+      <div class="cred"><b>Robinhood · Binance</b><span>Agentic AI · Web3 Wallet</span></div>
       <div class="cred"><b>AutoCodeRover</b><span>Acquired by Sonar</span></div>
-      <div class="cred"><b>Binance</b><span>Web3 Wallet</span></div>
+      <div class="cred"><b>VYNN AI</b><span>Founder · 5K+ users</span></div>
     </div>
     <div class="frame"></div>
   </div>
