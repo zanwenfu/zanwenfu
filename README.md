@@ -16,7 +16,7 @@
 
 Technology should benefit people. I try to make [things they want](https://makesomethingpeoplewant.dev), and I keep working until they're great.
 
-I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that, I shipped agentic AI at Robinhood and reliability infrastructure for Binance's Web3 Wallet, was an early employee at AutoCodeRover (acquired by Sonar), and founded VYNN AI.
+I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that, I shipped a proactive alert agent for Robinhood Cortex and reliability infrastructure for Binance's Web3 Wallet, was an early employee at AutoCodeRover (acquired by Sonar), and founded VYNN AI.
 
 ### Projects
 
