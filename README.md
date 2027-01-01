@@ -14,7 +14,7 @@
   <a href="mailto:zanwen.fu@duke.edu">zanwen.fu@duke.edu</a>
 </p>
 
-I try to make [things people want](https://makesomethingpeoplewant.dev), and I keep working until they're great. Technology should benefit people, so I find a real need, build the best solution I can, ship it and iterate.
+Technology should benefit people. I try to make [things they want](https://makesomethingpeoplewant.dev), and I keep working until they're great.
 
 I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that, I shipped agentic AI at Robinhood and reliability infrastructure for Binance's Web3 Wallet, was an early employee at AutoCodeRover (acquired by Sonar), and founded VYNN AI.
 
@@ -28,7 +28,7 @@ Most people who love music never get to write their own. Now the agent you alrea
 **[Tellwhen](https://tellwhen.app)**: the fastest and most reliable AI alert for anything on the web<br/>
 <sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tellwhen) · [live race](https://tellwhen.app/leaderboard)</sub>
 
-The news you care about often reaches you too late. Say what to watch for in plain words, and Tellwhen messages you when it happens. In a public race against seven other alerts, it was first on 45 of 58 stories.
+The news you care about often reaches you too late. Say what to watch for in plain words, and Tellwhen messages you when it happens. In a public race I ran against seven other alerts, it was first on 45 of 58 stories.
 
 **[VYNN AI](https://vynnai.com)**: a personal financial analyst for every investor<br/>
 <sub>Founder and sole engineer · 2025 · [how it's built](https://zanwenfu.com/projects/vynn-ai) · [agent code](https://github.com/Agentic-Analyst/stock-analyst)</sub>
