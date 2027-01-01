@@ -36,7 +36,7 @@ The news you care about often reaches you too late. Say what to watch for in pla
 Everyday investors deserve the research that institutions pay thousands for. Ask about any company and get a sourced report and a live Excel model in about two minutes, with every number computed, not generated. More than 5,000 investors have signed up.
 
 **[AutoCodeRover](https://autocoderover.dev)**: one of the first coding agents, acquired by Sonar<br/>
-<sub>Early employee · 2024 to 2025 · [the story](https://zanwenfu.com/blog/acr_blog) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin)</sub>
+<sub>Early employee · 2024 to 2025 · [code](https://github.com/AutoCodeRoverSG/auto-code-rover) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin) · [the story](https://zanwenfu.com/blog/acr_blog)</sub>
 
 In 2024, before Claude Code or Codex, it was fixing real GitHub issues on its own. I worked on lifting it to 51.6% on SWE-bench Verified, and built the JetBrains plugin that brought it into developers' editors.
 
