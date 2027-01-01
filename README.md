@@ -14,7 +14,7 @@
   <a href="mailto:zanwen.fu@duke.edu">zanwen.fu@duke.edu</a>
 </p>
 
-I try to make [things people want](https://makesomethingpeoplewant.dev), and I keep working until they're great. Technology should benefit people, so I find a real need, build the best solution I can, ship it and iterate. Good, better, best. [Never let it rest](https://neverstopbuilding.dev).
+I try to make [things people want](https://makesomethingpeoplewant.dev), and I keep working until they're great. Technology should benefit people, so I find a real need, build the best solution I can, ship it and iterate.
 
 I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that, I shipped agentic AI at Robinhood and reliability infrastructure for Binance's Web3 Wallet, was an early employee at AutoCodeRover (acquired by Sonar), and founded VYNN AI.
 
