@@ -20,25 +20,25 @@ I'm a Member of Technical Staff at [Mercor](https://www.mercor.com). Before that
 
 ### Projects
 
-**[Tenth Symphony](https://tenthsymphony.com)**: tell your agent a story and hear an orchestra play it<br/>
-<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tenth-symphony) · [plugin](https://github.com/zanwenfu/tenth-symphony)</sub>
+**[AutoCodeRover](https://autocoderover.dev)**: one of the first coding agents, acquired by Sonar<br/>
+<sub>Early employee · 2024 to 2025 · [code](https://github.com/AutoCodeRoverSG/auto-code-rover) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin) · [the story](https://zanwenfu.com/blog/acr_blog)</sub>
 
-Most people who love music never get to write their own. Now the agent you already use can turn your story into a full score, and you hear it in the sound of real instruments.
-
-**[Tellwhen](https://tellwhen.app)**: the fastest and most reliable AI alert for anything on the web<br/>
-<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tellwhen) · [live race](https://tellwhen.app/leaderboard)</sub>
-
-The news you care about often reaches you too late. Say what to watch for in plain words, and Tellwhen messages you when it happens. In a public race I ran against seven other alerts, it was first on 45 of 58 stories.
+In 2024, before Claude Code or Codex, it was fixing real GitHub issues on its own. I worked on lifting it to 51.6% on SWE-bench Verified, and built the JetBrains plugin that brought it into developers' editors.
 
 **[VYNN AI](https://vynnai.com)**: a personal financial analyst for every investor<br/>
 <sub>Founder and sole engineer · 2025 · [how it's built](https://zanwenfu.com/projects/vynn-ai) · [agent code](https://github.com/Agentic-Analyst/stock-analyst)</sub>
 
 Everyday investors deserve the research that institutions pay thousands for. Ask about any company and get a sourced report and a live Excel model in about two minutes, with every number computed, not generated. More than 5,000 investors have signed up.
 
-**[AutoCodeRover](https://autocoderover.dev)**: one of the first coding agents, acquired by Sonar<br/>
-<sub>Early employee · 2024 to 2025 · [code](https://github.com/AutoCodeRoverSG/auto-code-rover) · [IDE plugin](https://github.com/zanwenfu/jetbrains-ide-plugin) · [the story](https://zanwenfu.com/blog/acr_blog)</sub>
+**[Tellwhen](https://tellwhen.app)**: the fastest and most reliable AI alert for anything on the web<br/>
+<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tellwhen) · [live race](https://tellwhen.app/leaderboard)</sub>
 
-In 2024, before Claude Code or Codex, it was fixing real GitHub issues on its own. I worked on lifting it to 51.6% on SWE-bench Verified, and built the JetBrains plugin that brought it into developers' editors.
+The news you care about often reaches you too late. Say what to watch for in plain words, and Tellwhen messages you when it happens. In a public race I ran against seven other alerts, it was first on 45 of 58 stories.
+
+**[Tenth Symphony](https://tenthsymphony.com)**: tell your agent a story and hear an orchestra play it<br/>
+<sub>Creator · 2026 · [how it works](https://zanwenfu.com/projects/tenth-symphony) · [plugin](https://github.com/zanwenfu/tenth-symphony)</sub>
+
+Most people who love music never get to write their own. Now the agent you already use can turn your story into a full score, and you hear it in the sound of real instruments.
 
 ### Papers
 
